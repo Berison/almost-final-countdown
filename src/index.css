@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+@import "tailwindcss";
+
+* {
+  font-family: "Oswald", sans-serif;
+}
+
+#root {
+  @apply min-h-screen gap-5 py-5 bg-blue-50
+}
+
+.section {
+  @apply p-8 rounded-4xl bg-linear-65 from-purple-600 to-pink-700 text-white text-center w-full mx-auto my-10 shadow-xl/30 overflow-y-auto md:w-[70%]
+}
+
+.section-list {
+  @apply p-8 rounded-4xl bg-linear-65 from-purple-600 to-pink-700 text-white text-center grid grid-cols-2 gap-8 w-full mx-auto my-10 shadow-xl/30 overflow-y-auto md:w-[70%]
+}
+
+.set-name-input {
+  @apply px-8 py-3 outline-none bg-white rounded-full text-black shadow-xl transition-shadow hover:shadow-xl/30
+}
+
+.set-name-button {
+  @apply ml-3 cursor-pointer px-6 py-3 bg-sky-400 rounded-full shadow-xl transition-shadow hover:shadow-xl/30 disabled:shadow-none disabled:hover:shadow-none disabled:opacity-50
+}
+
+.timer-section {
+  @apply p-8 rounded-4xl bg-linear-to-r from-blue-500 to-cyan-500
+}
