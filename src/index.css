@@ -28,3 +28,31 @@
 .timer-section {
   @apply p-8 rounded-4xl bg-linear-to-r from-blue-500 to-cyan-500
 }
+
+.timer-title {
+  @apply text-3xl font-semibold mb-4;
+}
+
+.timer-target {
+  @apply p-2 mx-auto mb-8 text-2xl w-fit rounded-4xl text-amber-300 border border-amber-300 border-solid;
+}
+
+.timer-lost {
+  @apply p-2 mx-auto mb-4 text-2xl w-fit rounded-4xl text-pink-700 border border-pink-700 border-solid;
+}
+
+.timer-button {
+  @apply py-2 px-6 mb-2 rounded-full cursor-pointer bg-linear-65 from-purple-600 to-pink-700 shadow-xl transition-shadow hover:shadow-xl/30 disabled:shadow-none disabled:hover:shadow-none disabled:opacity-50;
+}
+
+.result-dialog {
+  @apply p-6 rounded-4xl text-pink-700 border border-pink-700 text-2xl fixed left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2
+}
+
+.result-dialog::backdrop {
+  @apply bg-black/60;
+}
+
+.dialog-close {
+  @apply py-2 px-6 mt-4 rounded-full cursor-pointer text-white bg-linear-65 from-purple-600 to-pink-700 shadow-xl transition-shadow hover:shadow-xl/30 disabled:shadow-none disabled:hover:shadow-none disabled:opacity-50;
+}
