@@ -14,9 +14,14 @@ export default function TimerChallenge({
 
   const timerIsActive = timeRemaining > 0 && timeRemaining < targetTime * 1000;
 
+  const secondText = `second${targetTime > 1 ? "s" : ""}`;
+
   if (timeRemaining <= 0) {
-    setTimeRemaining(targetTime * 1000);
     stopTimer();
+  }
+
+  function handleReset() {
+    setTimeRemaining(targetTime * 1000);
   }
 
   function handleStart() {
@@ -36,12 +41,17 @@ export default function TimerChallenge({
 
   return (
     <>
-      <ResultModal ref={dialog} result={"lost"} targetTime={targetTime} />
+      <ResultModal
+        ref={dialog}
+        targetTime={targetTime}
+        remainingTime={timeRemaining}
+        onReset={handleReset}
+      />
 
       <section className="timer-section">
         <h2 className="timer-title">{title}</h2>
         <p className="timer-target">
-          {targetTime} second{targetTime > 1 ? "s" : ""}
+          {targetTime} {secondText}
         </p>
 
         <p>
